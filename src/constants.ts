@@ -6,4 +6,4 @@ export const PLAYER_SPEED = 4;
 
 export const COIN_RADIUS = 14;
 
-export const GAME_DURATION = 60;
+export const GAME_DURATION = 10;
