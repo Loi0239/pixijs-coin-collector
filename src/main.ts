@@ -1,7 +1,5 @@
 import { Application } from "pixi.js";
 import { GAME_HEIGHT, GAME_WIDTH } from "./constants";
-import { createKeyboardInput } from "./input";
-import { createPlayer, updatePlayer } from "./player";
 import "./style.css";
 import { Game } from "./game";
 
